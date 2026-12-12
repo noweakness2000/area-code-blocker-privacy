@@ -3,14 +3,18 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Spam Fortress - Privacy Policy</title>
+    <title>Spam Fortress — Privacy Policy &amp; Terms of Service</title>
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
-        
+
+        html {
+            scroll-behavior: smooth;
+        }
+
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
             line-height: 1.6;
@@ -18,100 +22,158 @@
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             padding: 20px;
         }
-        
+
         .container {
-            max-width: 800px;
+            max-width: 820px;
             margin: 0 auto;
-            background: white;
+            background: #ffffff;
             border-radius: 10px;
-            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
             overflow: hidden;
         }
-        
+
         .header {
             background: #6200ff;
-            color: white;
-            padding: 40px 30px;
+            color: #ffffff;
+            padding: 40px 30px 30px;
             text-align: center;
         }
-        
+
         .header h1 {
             font-size: 2em;
-            margin-bottom: 10px;
+            margin-bottom: 8px;
         }
-        
+
+        .header p {
+            opacity: 0.92;
+            margin-bottom: 20px;
+        }
+
+        .nav-pills {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .nav-pills a {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.18);
+            color: #ffffff;
+            padding: 8px 18px;
+            border-radius: 999px;
+            font-weight: 600;
+            font-size: 0.95em;
+            text-decoration: none;
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            transition: background 0.15s ease;
+        }
+
+        .nav-pills a:hover {
+            background: rgba(255, 255, 255, 0.3);
+            text-decoration: none;
+        }
+
         .content {
             padding: 40px 30px;
         }
-        
+
+        .section-banner {
+            border-bottom: 2px solid #ede7f6;
+            padding-bottom: 10px;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            color: #6200ff;
+            font-size: 1.75em;
+        }
+
+        .section-banner:first-of-type {
+            margin-top: 10px;
+        }
+
         h2 {
             color: #6200ff;
-            margin-top: 30px;
-            margin-bottom: 15px;
-            font-size: 1.5em;
+            margin-top: 28px;
+            margin-bottom: 12px;
+            font-size: 1.35em;
         }
-        
+
         h3 {
-            color: #333;
-            margin-top: 20px;
-            margin-bottom: 10px;
-            font-size: 1.2em;
+            color: #222;
+            margin-top: 18px;
+            margin-bottom: 8px;
+            font-size: 1.1em;
         }
-        
+
         p {
-            margin-bottom: 15px;
+            margin-bottom: 14px;
         }
-        
+
         ul, ol {
-            margin-left: 20px;
+            margin-left: 22px;
             margin-bottom: 15px;
         }
-        
+
         li {
             margin-bottom: 8px;
         }
-        
+
         .checkmark {
-            color: #4caf50;
+            color: #2e7d32;
             font-weight: bold;
         }
-        
+
         .cross {
-            color: #f44336;
+            color: #c62828;
             font-weight: bold;
         }
-        
+
         a {
             color: #6200ff;
             text-decoration: none;
         }
-        
+
         a:hover {
             text-decoration: underline;
         }
-        
+
+        .effective-date {
+            background: #f3f0ff;
+            border-left: 4px solid #6200ff;
+            padding: 14px 16px;
+            border-radius: 4px;
+            margin-bottom: 24px;
+            font-weight: 600;
+        }
+
+        .highlight-box {
+            background: #fff8e1;
+            border-left: 4px solid #ffb300;
+            padding: 15px 16px;
+            margin: 18px 0;
+            border-radius: 4px;
+        }
+
+        .divider {
+            border: none;
+            border-top: 2px dashed #e0e0e0;
+            margin: 44px 0 36px;
+        }
+
         .footer {
             text-align: center;
-            padding: 20px;
+            padding: 24px 20px;
             background: #f5f5f5;
             color: #666;
             font-size: 0.9em;
         }
-        
-        .effective-date {
-            background: #f0f0f0;
-            padding: 15px;
-            border-radius: 5px;
-            margin-bottom: 20px;
-            font-weight: bold;
+
+        .footer p {
+            margin-bottom: 6px;
         }
-        
-        .highlight-box {
-            background: #fff3cd;
-            border-left: 4px solid #ffc107;
-            padding: 15px;
-            margin: 20px 0;
-            border-radius: 4px;
+
+        .footer p:last-child {
+            margin-bottom: 0;
         }
     </style>
 </head>
@@ -119,213 +181,131 @@
     <div class="container">
         <div class="header">
             <h1>🛡️ Spam Fortress</h1>
-            <p>Privacy Policy</p>
+            <p>Privacy Policy &amp; Terms of Service</p>
+            <div class="nav-pills">
+                <a href="#privacy">Privacy Policy</a>
+                <a href="#terms">Terms of Service</a>
+                <a href="#contact">Contact</a>
+            </div>
         </div>
-        
+
         <div class="content">
             <div class="effective-date">
-                Effective Date: January 9, 2026
+                Effective Date: December 12, 2026 &nbsp;·&nbsp; App Version: 3.20.3 &nbsp;·&nbsp; Developer: River Technologies
             </div>
 
-            <h2>Introduction</h2>
-            <p>Spam Fortress ("we," "our," or "the app") is committed to protecting your privacy. This Privacy Policy explains how our app handles your information.</p>
-            <p>Spam Fortress is developed by <strong>River Technologies</strong>.</p>
+            <!-- ==================== PRIVACY POLICY ==================== -->
+            <h1 id="privacy" class="section-banner">Privacy Policy</h1>
 
-            <h2>Information We Collect</h2>
-            <p>Spam Fortress requires access to the following permissions to function:</p>
+            <h2>1. Introduction</h2>
+            <p>Spam Fortress ("we," "our," or "the app"), developed by <strong>River Technologies</strong>, is designed from the ground up for local, on-device call screening. This Privacy Policy explains what permissions the app uses, what data is stored on your device, and how optional Google Play purchases are handled.</p>
 
-            <h3>Required Permissions</h3>
+            <h2>2. Permissions We Use</h2>
+            <p>Spam Fortress requests only the minimum Android permissions needed to screen calls and manage optional Pro purchases:</p>
             <ul>
-                <li><strong>Contacts (READ_CONTACTS)</strong>: To check if incoming callers are in your contact list and exempt them from blocking</li>
-                <li><strong>Phone State (READ_PHONE_STATE)</strong>: To detect incoming calls in real-time</li>
-                <li><strong>Call Log (READ_CALL_LOG)</strong>: To maintain a history of blocked calls within the app</li>
-                <li><strong>Post Notifications (POST_NOTIFICATIONS)</strong>: To show you notifications when calls are blocked</li>
+                <li><strong>Call Screening Role (<code>BIND_SCREENING_SERVICE</code> / Default Caller ID &amp; Spam App)</strong>: Required by Android to evaluate incoming calls against your rules before your phone rings.</li>
+                <li><strong>Contacts (<code>READ_CONTACTS</code>)</strong>: Used locally on your device to check whether an incoming caller is in your contacts (so contacts ring through unless individually blocked) and to show contact names in Blocked Numbers and Recent Calls.</li>
+                <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>)</strong>: Used on Android 13+ to display local notifications when a call is blocked (if enabled). Blocked-call notifications hide caller numbers on locked screens by default.</li>
+                <li><strong>Internet (<code>INTERNET</code>)</strong>: Used exclusively by Google Play Billing to process and verify optional Pro subscriptions and one-time purchases. Spam Fortress has no backend servers and never transmits your call, contact, or list data.</li>
             </ul>
+            <p><strong>Permissions we do NOT request:</strong> Spam Fortress does <em>not</em> request <code>READ_CALL_LOG</code>, <code>READ_PHONE_STATE</code>, or <code>WRITE_CONTACTS</code>. When you tap "Add to contacts," the app opens your device's built-in Contacts app so you control the entry directly.</p>
 
-            <h3>Optional Permissions</h3>
-            <ul>
-                <li><strong>Add Contacts (WRITE_CONTACTS)</strong>: Only used when you manually choose to add a blocked number to your contacts from the block list</li>
-            </ul>
-
-            <h2>How We Use Your Information</h2>
-            <p>All data accessed by Spam Fortress is:</p>
+            <h2>3. How Your Data Is Handled</h2>
             <ul>
                 <li><span class="checkmark">✓</span> <strong>Stored locally on your device only</strong></li>
                 <li><span class="checkmark">✓</span> <strong>Never transmitted to external servers</strong></li>
-                <li><span class="checkmark">✓</span> <strong>Never shared with third parties</strong></li>
-                <li><span class="checkmark">✓</span> <strong>Never sold or used for advertising</strong></li>
-                <li><span class="checkmark">✓</span> <strong>Used solely to provide call blocking functionality</strong></li>
+                <li><span class="checkmark">✓</span> <strong>Never sold, rented, or shared with advertisers or data brokers</strong></li>
+                <li><span class="checkmark">✓</span> <strong>Used solely to provide call screening functionality</strong></li>
             </ul>
 
-            <h2>Data Storage</h2>
-            
-            <h3>What We Store Locally</h3>
+            <h2>4. Local Data Storage</h2>
+            <h3>What Is Stored Locally on Your Device</h3>
             <ul>
-                <li><strong>Blocked area codes</strong>: Stored in your device's local storage</li>
-                <li><strong>Allowed area codes</strong>: Stored in your device's local storage (when using Allow Only mode)</li>
-                <li><strong>Individual blocked numbers</strong>: Stored in your device's local storage</li>
-                <li><strong>Call history</strong>:
-                    <ul>
-                        <li>Free users: Last 25 blocked calls</li>
-                        <li>Pro users: Last 100 blocked calls</li>
-                    </ul>
-                </li>
-                <li><strong>Schedule settings</strong>: Your blocking schedule preferences (Pro feature)</li>
-                <li><strong>App preferences</strong>: Your blocking mode, notification settings, etc.</li>
+                <li><strong>Blocked &amp; Allowed Area Codes</strong>: Your configured 3-digit area code lists.</li>
+                <li><strong>Individual Blocked Numbers</strong>: Numbers you choose to block 24/7, along with the date added.</li>
+                <li><strong>Block History</strong>: A local log of calls blocked by Spam Fortress (Free plan keeps the last 25 entries; Pro plan keeps the last 100 entries).</li>
+                <li><strong>Recent Calls</strong>: A local log of up to 100 recent incoming calls screened by Spam Fortress (both blocked and allowed) so you can review screening decisions or block a caller with one tap.</li>
+                <li><strong>App Preferences &amp; Schedule</strong>: Your blocking mode, notification and sound settings, Block Unknown Callers preference, and optional Pro blocking schedule.</li>
+                <li><strong>Optional Backup Files (Pro)</strong>: When you use Backup/Restore, Spam Fortress writes or reads a plain-text JSON file containing only your area code and blocked number lists in the storage location you select via Android's system file picker.</li>
             </ul>
 
-            <h3>What We DON'T Store</h3>
+            <h3>What We Do NOT Store or Collect</h3>
             <ul>
-                <li><span class="cross">✗</span> We do not store your contacts</li>
-                <li><span class="cross">✗</span> We do not store your call log beyond the blocked calls history</li>
-                <li><span class="cross">✗</span> We do not store any personal information</li>
-                <li><span class="cross">✗</span> We do not store your payment information (handled by Google)</li>
+                <li><span class="cross">✗</span> We do not copy or upload your address book or contacts</li>
+                <li><span class="cross">✗</span> We do not collect analytics, telemetry, crash reports, or advertising IDs</li>
+                <li><span class="cross">✗</span> We do not see or store your payment card or billing details (handled exclusively by Google Play)</li>
+                <li><span class="cross">✗</span> We do not log phone numbers in release builds</li>
             </ul>
 
-            <h2>Subscription Information</h2>
-            <p>Spam Fortress offers optional paid subscriptions and one-time purchases through Google Play:</p>
-            <ul>
-                <li><strong>Monthly Subscription</strong>: $1.29/month</li>
-                <li><strong>Annual Subscription</strong>: $6.99/year</li>
-                <li><strong>Lifetime Purchase</strong>: $15.99 one-time</li>
-            </ul>
+            <h2>5. Third-Party Services (Google Play Billing)</h2>
+            <p>Spam Fortress uses only one third-party service: <strong>Google Play Billing</strong>, solely to process and verify optional Pro subscriptions (Monthly, Annual) and Lifetime one-time purchases. Google Play handles all payment processing under the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>. Spam Fortress caches your Pro entitlement status locally and periodically re-verifies it with Google Play.</p>
 
-            <h3>Payment Processing</h3>
-            <ul>
-                <li>All payment processing is handled entirely by Google Play</li>
-                <li>We do not collect, see, or store your payment information</li>
-                <li>Your subscription status is checked through Google Play Billing API</li>
-                <li>All billing data is handled by Google per their privacy policy</li>
-            </ul>
-
-            <h3>Grace Period</h3>
-            <p>When your Pro subscription expires:</p>
-            <ul>
-                <li>You have 7 days to reduce your blocked items to Free limits</li>
-                <li>Daily reminders show how many days remain</li>
-                <li>After 7 days, excess items are automatically removed</li>
-                <li>Newest items are removed first, oldest items are kept</li>
-            </ul>
-
-            <h2>Third-Party Services</h2>
-            <p>Spam Fortress uses only one third-party service:</p>
-
-            <h3>Google Play Billing</h3>
-            <ul>
-                <li><strong>Purpose</strong>: To process purchases and subscriptions</li>
-                <li><strong>Data shared</strong>: Your Google account's purchase status only</li>
-                <li><strong>Privacy policy</strong>: <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></li>
-            </ul>
-
-            <h3>What We Don't Use</h3>
-            <ul>
-                <li><span class="cross">✗</span> No analytics services</li>
-                <li><span class="cross">✗</span> No advertising networks</li>
-                <li><span class="cross">✗</span> No tracking or telemetry</li>
-                <li><span class="cross">✗</span> No crash reporting services</li>
-                <li><span class="cross">✗</span> No cloud storage services</li>
-            </ul>
-
-            <h2>Data Security</h2>
-            <p>We take security seriously:</p>
-            <ul>
-                <li>All data is stored using Android's secure SharedPreferences</li>
-                <li>App data is protected by Android's app sandbox</li>
-                <li>No network transmission of personal data</li>
-                <li>Code is obfuscated with R8/ProGuard</li>
-            </ul>
-
-            <h2>Data Deletion</h2>
-            <p>You can delete all app data at any time by:</p>
-            <ol>
-                <li><strong>Clear app data</strong>: Settings → Apps → Spam Fortress → Storage → Clear Data</li>
-                <li><strong>Uninstall the app</strong>: This removes all data permanently</li>
-            </ol>
-
-            <p>When you uninstall the app:</p>
-            <ul>
-                <li>All blocked area codes are deleted</li>
-                <li>All call history is deleted</li>
-                <li>All preferences are deleted</li>
-                <li>Your subscription status remains with Google Play (managed through Google Play Store)</li>
-            </ul>
-
-            <h2>Data Deletion Requests</h2>
-            
+            <h2>6. Data Security &amp; Deletion</h2>
             <div class="highlight-box">
-                <strong>Important:</strong> Spam Fortress stores all data locally on your device and never transmits data to our servers. There is no server-side data to delete.
+                <strong>No Server-Side Data:</strong> Because Spam Fortress stores all data exclusively on your device inside Android's private app sandbox (with cloud auto-backup disabled), there is no server-side data to request or delete.
             </div>
-
-            <h3>How to Delete Your Data</h3>
-            <p>Since all data is stored only on your device, you can delete it instantly:</p>
-
-            <p><strong>Method 1: Clear App Data</strong></p>
+            <p>You can delete all app data instantly at any time by:</p>
             <ol>
-                <li>Open Android Settings</li>
-                <li>Tap "Apps" or "Applications"</li>
-                <li>Find and tap "Spam Fortress"</li>
-                <li>Tap "Storage"</li>
-                <li>Tap "Clear Data" or "Clear Storage"</li>
+                <li><strong>Clearing Block History in-app</strong>: Options → Clear Block History.</li>
+                <li><strong>Clearing all app data</strong>: Android Settings → Apps → Spam Fortress → Storage → Clear Storage / Clear Data.</li>
+                <li><strong>Uninstalling the app</strong>: Permanently deletes all local lists, logs, and settings from your device. (Active Google Play subscriptions remain managed in your Google Play account until cancelled.)</li>
             </ol>
 
-            <p><strong>Method 2: Uninstall App</strong></p>
-            <ol>
-                <li>Long-press the Spam Fortress icon</li>
-                <li>Tap "Uninstall"</li>
-                <li>Confirm uninstall</li>
-            </ol>
+            <h2>7. Children's Privacy</h2>
+            <p>Spam Fortress is not directed to children under 13 and does not knowingly collect personal information from children.</p>
 
-            <p>This permanently removes:</p>
+            <h2>8. Your Privacy Rights</h2>
+            <p>Because all data stays locally on your device, you retain full direct control to view, export, modify, or delete it at any time in accordance with GDPR, CCPA, and applicable privacy laws. You may revoke Android permissions at any time in your device settings.</p>
+
+            <hr class="divider">
+
+            <!-- ==================== TERMS OF SERVICE ==================== -->
+            <h1 id="terms" class="section-banner">Terms of Service</h1>
+
+            <h2>1. Acceptance of Terms</h2>
+            <p>By downloading, installing, or using Spam Fortress ("the App"), you agree to these Terms of Service ("Terms") with <strong>River Technologies</strong>. If you do not agree to these Terms, do not use the App.</p>
+
+            <h2>2. License &amp; Permitted Use</h2>
+            <p>River Technologies grants you a limited, non-exclusive, non-transferable, revocable license to use the App for personal, non-commercial call screening on Android devices you own or control. You may not reverse-engineer, decompile, resell, redistribute, or attempt to bypass paid Pro feature restrictions.</p>
+
+            <h2>3. Call Screening &amp; Emergency Call Notice</h2>
+            <div class="highlight-box">
+                <strong>Important Safety Notice:</strong> Spam Fortress includes an emergency-number safeguard designed to allow emergency and short-code numbers (such as 911) to ring through. However, call screening depends on caller ID information supplied by your mobile carrier and Android's Call Screening framework.
+            </div>
             <ul>
-                <li>All blocked area codes</li>
-                <li>All blocked numbers</li>
-                <li>All call history</li>
-                <li>All app settings</li>
+                <li><strong>Block Unknown Callers:</strong> If you choose to enable the optional <em>Block Unknown Callers</em> setting, calls arriving with hidden, private, or withheld caller ID will be rejected. Some emergency callbacks (such as a 911 dispatcher or law enforcement returning a call) may arrive with hidden caller ID and could be blocked while that toggle is enabled.</li>
+                <li><strong>No Guarantee:</strong> Spam Fortress screens calls solely using the rules you configure (area codes, individual numbers, schedule, and contacts). River Technologies does not guarantee that all unwanted calls will be blocked or that legitimate calls will never be blocked by your rules. You are responsible for reviewing and maintaining your own block/allow lists.</li>
             </ul>
 
-            <h3>No Server-Side Data</h3>
-            <p>Spam Fortress does not collect or store any data on our servers. We cannot delete data that doesn't exist in our systems. Everything is private and under your control.</p>
-            <p>For questions about data deletion, email: <a href="mailto:rivertechnologies@pm.me">rivertechnologies@pm.me</a></p>
-
-            <h2>Children's Privacy</h2>
-            <p>Spam Fortress does not knowingly collect information from children under 13. Our app is not directed at children and we do not knowingly collect personal information from minors.</p>
-            <p>If you are a parent or guardian and believe your child has provided us with personal information, please contact us at <a href="mailto:rivertechnologies@pm.me">rivertechnologies@pm.me</a>.</p>
-
-            <h2>International Users</h2>
-            <p>Spam Fortress is available worldwide. All data is stored locally on your device regardless of your location. No data is transferred internationally.</p>
-
-            <h2>Changes to This Policy</h2>
-            <p>We may update this Privacy Policy from time to time. Changes will be posted at this URL with an updated "Effective Date."</p>
-            <p>We encourage you to review this Privacy Policy periodically for any changes.</p>
-
-            <h2>Your Rights</h2>
-            <p>Depending on your jurisdiction, you may have the right to:</p>
+            <h2>4. Spam Fortress Pro, Subscriptions &amp; Refunds</h2>
+            <p>Spam Fortress offers a free tier (up to 3 area codes, 5 individually blocked numbers, and 25 block history entries) and optional paid <strong>Spam Fortress Pro</strong> upgrades via Google Play:</p>
             <ul>
-                <li>Access your personal data (all stored locally on your device)</li>
-                <li>Delete your personal data (clear app data or uninstall)</li>
-                <li>Opt-out of data collection (don't grant permissions)</li>
+                <li><strong>Plans:</strong> Monthly Subscription, Annual Subscription, or Lifetime one-time purchase. Current localized pricing is displayed in Google Play before you confirm payment.</li>
+                <li><strong>Auto-Renewal &amp; Cancellation:</strong> Monthly and Annual subscriptions automatically renew unless cancelled at least 24 hours before the end of the current billing period. You can manage or cancel your subscription anytime in <strong>Google Play → Payments &amp; subscriptions</strong> (or via Options → Spam Fortress Pro → Manage Subscription inside the app).</li>
+                <li><strong>Refunds:</strong> All payments and refund requests are processed by Google Play in accordance with Google Play's billing and refund policies.</li>
+                <li><strong>After Expiration (No Auto-Deletion):</strong> If a Pro subscription expires while your lists exceed Free limits, Pro-only features (such as Schedule, Trusted Callers, Statistics, Search, Quick Add, and Backup/Restore) pause, and a reminder banner is shown. Spam Fortress does <em>not</em> automatically delete your existing blocked area codes or blocked numbers; you may keep them, trim them manually, or renew Pro.</li>
             </ul>
-            <p>Since all data is stored locally on your device, you have complete control at all times.</p>
 
-            <h2>Contact Us</h2>
-            <p>If you have questions about this Privacy Policy, concerns about your privacy, or requests regarding your data:</p>
-            <p><strong>Email</strong>: <a href="mailto:rivertechnologies@pm.me">rivertechnologies@pm.me</a></p>
-            <p><strong>Developer</strong>: River Technologies</p>
-            <p>We will respond to all inquiries within 48 hours.</p>
+            <h2>5. Local Backups &amp; Data Responsibility</h2>
+            <p>Because Spam Fortress does not store your lists on remote servers, you are responsible for creating and storing your own backup files (for example, using the Pro Backup/Restore feature) before uninstalling the app, clearing app data, or switching devices.</p>
 
-            <h2>Compliance</h2>
-            <p>This Privacy Policy complies with:</p>
+            <h2>6. Disclaimer of Warranties &amp; Limitation of Liability</h2>
+            <p>To the maximum extent permitted by applicable law, the App is provided <strong>"AS IS"</strong> and <strong>"AS AVAILABLE"</strong> without warranties of any kind, whether express or implied, including merchantability, fitness for a particular purpose, or uninterrupted operation. To the fullest extent permitted by law, River Technologies shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or for missed or unwanted calls arising from your use of or inability to use the App.</p>
+            <p>Nothing in these Terms limits or excludes any statutory consumer rights that cannot lawfully be waived under applicable law, including consumer protection laws in the European Economic Area (EEA) and the United Kingdom (UK).</p>
+
+            <h2>7. Changes to These Policies</h2>
+            <p>We may update this Privacy Policy and Terms of Service from time to time to reflect app updates or legal requirements. Updates will be posted at this URL with a revised Effective Date. Continued use of the App after changes take effect constitutes acceptance of the updated Terms.</p>
+
+            <h2 id="contact">8. Contact Information</h2>
+            <p>For support, privacy questions, or inquiries regarding these Terms:</p>
             <ul>
-                <li>Google Play Store policies</li>
-                <li>Android data handling best practices</li>
-                <li>General Data Protection Regulation (GDPR) principles</li>
-                <li>California Consumer Privacy Act (CCPA) principles</li>
+                <li><strong>Developer:</strong> River Technologies</li>
+                <li><strong>Email:</strong> <a href="mailto:rivertechnologies@pm.me">rivertechnologies@pm.me</a></li>
             </ul>
         </div>
 
         <div class="footer">
-            <p><strong>Last Updated: January 9, 2026</strong></p>
-            <p><strong>Version: 3.0</strong></p>
+            <p><strong>Last Updated: December 12, 2026</strong> &nbsp;·&nbsp; <strong>Spam Fortress v3.20.3</strong></p>
             <p>© 2026 River Technologies. All rights reserved.</p>
         </div>
     </div>
